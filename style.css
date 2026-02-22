@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #dff3f7;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+  color: #003b4f;
+}
+
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #003b4f;
+  font-weight: 500;
+}
+
+.icons i {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 90vh;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  gap: 40px;
+}
+
+/* text */
+.hero-text {
+  max-width: 420px;
+  color: #003b4f;
+}
+
+.hero-text h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+.hero-text p {
+  margin-top: 15px;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: none;
+  background: #00bcd4;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== SLIDER ===== */
+.slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px;
+  cursor: ew-resize;
+}
+
+.cards::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 300px;
+  height: 350px;
+  border-radius: 25px;
+  display: flex;
+  align-items: flex-end;
+  padding: 15px;
+  color: white;
+  font-weight: bold;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+  will-change: transform;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
